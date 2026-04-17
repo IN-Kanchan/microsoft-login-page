@@ -1,0 +1,53 @@
+.container{
+    padding:12px;
+    font: 1em sans-serif;
+}
+.main-heading{
+    display: flex;
+}
+.image{
+    margin-top: 10px;
+}
+.microsoft-heading{
+    color: rgb(99, 87, 87);
+    margin: 15px;
+}
+.input-data{
+    border-color: rgb(3, 3, 26);
+    border-top: 1px ;
+    border-left: 1px;
+    border-right: 1px;
+    outline: none;
+    font-size: 17px;
+    width: 100%;
+    padding: 5px;
+    
+}
+.no-account-heading{
+    color:rgb(66, 59, 59);
+    font-size: 14px;
+    font-weight: 50;
+}
+.link-color{
+    color: hwb(240 36% 13%);
+    font-size: 14px;
+    font-weight: 50;
+    text-decoration: none;
+}
+.button-line{
+    padding: 30px;
+    display: flex;
+    justify-content: end;
+}
+.button-block{
+    height: 30px;
+    width: 85px;
+    border: none;
+    margin: 5px;
+}
+.last{
+    text-decoration: none;
+    color: rgb(44, 39, 39);
+    padding: 20px;
+    font-size: 15px;
+}
